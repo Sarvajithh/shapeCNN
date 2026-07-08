@@ -9,7 +9,7 @@ from torch.utils.data import Dataset
 from torchvision import transforms
 from PIL import Image
 
-import config as C
+import classifier.configs.config as C
 
 
 def _hsv_mask_crops(img_bgr, min_area, max_bbox):

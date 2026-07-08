@@ -11,9 +11,9 @@ from torch.utils.data import DataLoader, WeightedRandomSampler
 from PIL import Image
 from tqdm import tqdm
 
-import config as C
-from model import ShapeCNN
-from utils import (
+import configs.config as C
+from src.model import ShapeCNN
+from src.utils import (
     get_object_crops, cv_shape_label, train_tf, val_tf,
     CropDataset, ValWrapper, mixup_batch,
 )
